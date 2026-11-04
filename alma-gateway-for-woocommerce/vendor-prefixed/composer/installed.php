@@ -28,38 +28,38 @@
     ),
     'guzzlehttp/guzzle' => 
     array (
-      'pretty_version' => '7.15.x-dev',
-      'version' => '7.15.9999999.9999999-dev',
+      'pretty_version' => '7.16.1',
+      'version' => '7.16.1.0',
       'type' => 'library',
       'install_path' => __DIR__ . '/../guzzlehttp/guzzle',
       'aliases' => 
       array (
       ),
-      'reference' => 'ee80339fd9177ba44c49cdb653ff02a4d1106b9a',
+      'reference' => '81755d989b3007ca7f88a069857553cd08e7dc2e',
       'dev_requirement' => false,
     ),
     'guzzlehttp/promises' => 
     array (
-      'pretty_version' => '2.5.x-dev',
-      'version' => '2.5.9999999.9999999-dev',
+      'pretty_version' => '2.6.0',
+      'version' => '2.6.0.0',
       'type' => 'library',
       'install_path' => __DIR__ . '/../guzzlehttp/promises',
       'aliases' => 
       array (
       ),
-      'reference' => 'cde49999552d185d64715fe9c1f77a2aadd2f9f1',
+      'reference' => '3d88c829bd5f13d13847b39067dbf09a60af2154',
       'dev_requirement' => false,
     ),
     'guzzlehttp/psr7' => 
     array (
-      'pretty_version' => '2.13.x-dev',
-      'version' => '2.13.9999999.9999999-dev',
+      'pretty_version' => '2.13.2',
+      'version' => '2.13.2.0',
       'type' => 'library',
       'install_path' => __DIR__ . '/../guzzlehttp/psr7',
       'aliases' => 
       array (
       ),
-      'reference' => '95e7828100de18b4e269fb1703be530082d5166d',
+      'reference' => 'adee536f95101929f262b8c59e8a61472f347d58',
       'dev_requirement' => false,
     ),
     'level-2/dice' => 
@@ -76,13 +76,12 @@
     ),
     'psr/http-client' => 
     array (
-      'pretty_version' => 'dev-master',
-      'version' => 'dev-master',
+      'pretty_version' => '1.0.3',
+      'version' => '1.0.3.0',
       'type' => 'library',
       'install_path' => __DIR__ . '/../psr/http-client',
       'aliases' => 
       array (
-        0 => '1.0.x-dev',
       ),
       'reference' => 'bb5906edc1c324c9a05aa0873d40117941e5fa90',
       'dev_requirement' => false,
@@ -101,13 +100,12 @@
     ),
     'psr/http-message' => 
     array (
-      'pretty_version' => 'dev-master',
-      'version' => 'dev-master',
+      'pretty_version' => '2.0',
+      'version' => '2.0.0.0',
       'type' => 'library',
       'install_path' => __DIR__ . '/../psr/http-message',
       'aliases' => 
       array (
-        0 => '2.0.x-dev',
       ),
       'reference' => '402d35bcb92c70c026d1a6a9883f06b2ead23d71',
       'dev_requirement' => false,
@@ -138,8 +136,8 @@
     ),
     'symfony/deprecation-contracts' => 
     array (
-      'pretty_version' => '2.5.x-dev',
-      'version' => '2.5.9999999.9999999-dev',
+      'pretty_version' => 'v2.5.4',
+      'version' => '2.5.4.0',
       'type' => 'library',
       'install_path' => __DIR__ . '/../symfony/deprecation-contracts',
       'aliases' => 
@@ -150,8 +148,8 @@
     ),
     'symfony/polyfill-php80' => 
     array (
-      'pretty_version' => '1.x-dev',
-      'version' => '1.9999999.9999999.9999999-dev',
+      'pretty_version' => 'v1.43.0',
+      'version' => '1.43.0.0',
       'type' => 'library',
       'install_path' => __DIR__ . '/../symfony/polyfill-php80',
       'aliases' => 

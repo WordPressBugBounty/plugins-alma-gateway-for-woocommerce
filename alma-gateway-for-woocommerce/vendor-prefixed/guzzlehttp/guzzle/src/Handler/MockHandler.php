@@ -83,7 +83,7 @@ class MockHandler implements \Alma_Gateway_Countable
         }
 
         if (isset($options['delay']) && \is_numeric($options['delay'])) {
-            \usleep((int) $options['delay'] * 1000);
+            \usleep((int) ($options['delay'] * 1000));
         }
 
         $this->lastRequest = $request;

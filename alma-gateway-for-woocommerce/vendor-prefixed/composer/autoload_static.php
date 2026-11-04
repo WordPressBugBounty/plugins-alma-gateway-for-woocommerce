@@ -4,7 +4,7 @@
 
 namespace Alma\Vendor\Composer\Autoload;
 
-class ComposerStaticInit5c5cdc4fa166f260f2503fffdc03ea3c
+class ComposerStaticInit944069ea30bf92038ac8291c8b0e568b
 {
     public static $files = array (
         'e3811edf620df906119dde7e62fb7164' => __DIR__ . '/..' . '/symfony/deprecation-contracts/function.php',
@@ -421,6 +421,7 @@ class ComposerStaticInit5c5cdc4fa166f260f2503fffdc03ea3c
         'Alma\\Vendor\\GuzzleHttp\\Promise\\PromisorInterface' => __DIR__ . '/..' . '/guzzlehttp/promises/src/PromisorInterface.php',
         'Alma\\Vendor\\GuzzleHttp\\Promise\\RejectedPromise' => __DIR__ . '/..' . '/guzzlehttp/promises/src/RejectedPromise.php',
         'Alma\\Vendor\\GuzzleHttp\\Promise\\RejectionException' => __DIR__ . '/..' . '/guzzlehttp/promises/src/RejectionException.php',
+        'Alma\\Vendor\\GuzzleHttp\\Promise\\State' => __DIR__ . '/..' . '/guzzlehttp/promises/src/State.php',
         'Alma\\Vendor\\GuzzleHttp\\Promise\\TaskQueue' => __DIR__ . '/..' . '/guzzlehttp/promises/src/TaskQueue.php',
         'Alma\\Vendor\\GuzzleHttp\\Promise\\TaskQueueInterface' => __DIR__ . '/..' . '/guzzlehttp/promises/src/TaskQueueInterface.php',
         'Alma\\Vendor\\GuzzleHttp\\Promise\\Utils' => __DIR__ . '/..' . '/guzzlehttp/promises/src/Utils.php',
@@ -503,9 +504,9 @@ class ComposerStaticInit5c5cdc4fa166f260f2503fffdc03ea3c
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInit5c5cdc4fa166f260f2503fffdc03ea3c::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInit5c5cdc4fa166f260f2503fffdc03ea3c::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInit5c5cdc4fa166f260f2503fffdc03ea3c::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit944069ea30bf92038ac8291c8b0e568b::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit944069ea30bf92038ac8291c8b0e568b::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInit944069ea30bf92038ac8291c8b0e568b::$classMap;
 
         }, null, ClassLoader::class);
     }
