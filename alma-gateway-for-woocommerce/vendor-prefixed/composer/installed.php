@@ -16,50 +16,50 @@
   array (
     'alma/alma-php-client' => 
     array (
-      'pretty_version' => '3.0.2',
-      'version' => '3.0.2.0',
+      'pretty_version' => '3.1.0',
+      'version' => '3.1.0.0',
       'type' => 'library',
       'install_path' => __DIR__ . '/../alma/alma-php-client',
       'aliases' => 
       array (
       ),
-      'reference' => 'dcb5eb2d67b485b6ae4ddd59b19917b4e0dda922',
+      'reference' => 'c352bbf5cf424f575c137c3a7ffc81e41bb1a363',
       'dev_requirement' => false,
     ),
     'guzzlehttp/guzzle' => 
     array (
-      'pretty_version' => '7.16.1',
-      'version' => '7.16.1.0',
+      'pretty_version' => '7.17.0',
+      'version' => '7.17.0.0',
       'type' => 'library',
       'install_path' => __DIR__ . '/../guzzlehttp/guzzle',
       'aliases' => 
       array (
       ),
-      'reference' => '81755d989b3007ca7f88a069857553cd08e7dc2e',
+      'reference' => 'f61ba5ea0a55032a55ddbb72cab7d307c1043654',
       'dev_requirement' => false,
     ),
     'guzzlehttp/promises' => 
     array (
-      'pretty_version' => '2.6.0',
-      'version' => '2.6.0.0',
+      'pretty_version' => '2.6.2',
+      'version' => '2.6.2.0',
       'type' => 'library',
       'install_path' => __DIR__ . '/../guzzlehttp/promises',
       'aliases' => 
       array (
       ),
-      'reference' => '3d88c829bd5f13d13847b39067dbf09a60af2154',
+      'reference' => '72e93ed2b1f3d8c09d1460c950bd5726face7ccd',
       'dev_requirement' => false,
     ),
     'guzzlehttp/psr7' => 
     array (
-      'pretty_version' => '2.13.2',
-      'version' => '2.13.2.0',
+      'pretty_version' => '2.13.6',
+      'version' => '2.13.6.0',
       'type' => 'library',
       'install_path' => __DIR__ . '/../guzzlehttp/psr7',
       'aliases' => 
       array (
       ),
-      'reference' => 'adee536f95101929f262b8c59e8a61472f347d58',
+      'reference' => '2bd3dccf56e99cdacf74b1ad5e06a08a5a7739f2',
       'dev_requirement' => false,
     ),
     'level-2/dice' => 

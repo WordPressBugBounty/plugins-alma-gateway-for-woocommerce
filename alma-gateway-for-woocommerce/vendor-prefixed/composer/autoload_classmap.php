@@ -195,6 +195,7 @@ return array(
     'Alma\\Vendor\\Alma\\Client\\Application\\DTO\\OrderDto' => $vendorDir . '/alma/alma-php-client/src/Client/Application/DTO/OrderDto.php',
     'Alma\\Vendor\\Alma\\Client\\Application\\DTO\\PaymentDto' => $vendorDir . '/alma/alma-php-client/src/Client/Application/DTO/PaymentDto.php',
     'Alma\\Vendor\\Alma\\Client\\Application\\DTO\\RefundDto' => $vendorDir . '/alma/alma-php-client/src/Client/Application/DTO/RefundDto.php',
+    'Alma\\Vendor\\Alma\\Client\\Application\\DTO\\RequestedProductDto' => $vendorDir . '/alma/alma-php-client/src/Client/Application/DTO/RequestedProductDto.php',
     'Alma\\Vendor\\Alma\\Client\\Application\\DTO\\ShareOfCheckout\\ShareOfCheckoutDto' => $vendorDir . '/alma/alma-php-client/src/Client/Application/DTO/ShareOfCheckout/ShareOfCheckoutDto.php',
     'Alma\\Vendor\\Alma\\Client\\Application\\DTO\\ShareOfCheckout\\ShareOfCheckoutOrderDto' => $vendorDir . '/alma/alma-php-client/src/Client/Application/DTO/ShareOfCheckout/ShareOfCheckoutOrderDto.php',
     'Alma\\Vendor\\Alma\\Client\\Application\\DTO\\ShareOfCheckout\\ShareOfCheckoutPaymentMethodDto' => $vendorDir . '/alma/alma-php-client/src/Client/Application/DTO/ShareOfCheckout/ShareOfCheckoutPaymentMethodDto.php',

@@ -4,7 +4,7 @@
 
 namespace Alma\Vendor\Composer\Autoload;
 
-class ComposerStaticInit944069ea30bf92038ac8291c8b0e568b
+class ComposerStaticInit3c82990d1b9bb314b6bb6579c0be797c
 {
     public static $files = array (
         'e3811edf620df906119dde7e62fb7164' => __DIR__ . '/..' . '/symfony/deprecation-contracts/function.php',
@@ -268,6 +268,7 @@ class ComposerStaticInit944069ea30bf92038ac8291c8b0e568b
         'Alma\\Vendor\\Alma\\Client\\Application\\DTO\\OrderDto' => __DIR__ . '/..' . '/alma/alma-php-client/src/Client/Application/DTO/OrderDto.php',
         'Alma\\Vendor\\Alma\\Client\\Application\\DTO\\PaymentDto' => __DIR__ . '/..' . '/alma/alma-php-client/src/Client/Application/DTO/PaymentDto.php',
         'Alma\\Vendor\\Alma\\Client\\Application\\DTO\\RefundDto' => __DIR__ . '/..' . '/alma/alma-php-client/src/Client/Application/DTO/RefundDto.php',
+        'Alma\\Vendor\\Alma\\Client\\Application\\DTO\\RequestedProductDto' => __DIR__ . '/..' . '/alma/alma-php-client/src/Client/Application/DTO/RequestedProductDto.php',
         'Alma\\Vendor\\Alma\\Client\\Application\\DTO\\ShareOfCheckout\\ShareOfCheckoutDto' => __DIR__ . '/..' . '/alma/alma-php-client/src/Client/Application/DTO/ShareOfCheckout/ShareOfCheckoutDto.php',
         'Alma\\Vendor\\Alma\\Client\\Application\\DTO\\ShareOfCheckout\\ShareOfCheckoutOrderDto' => __DIR__ . '/..' . '/alma/alma-php-client/src/Client/Application/DTO/ShareOfCheckout/ShareOfCheckoutOrderDto.php',
         'Alma\\Vendor\\Alma\\Client\\Application\\DTO\\ShareOfCheckout\\ShareOfCheckoutPaymentMethodDto' => __DIR__ . '/..' . '/alma/alma-php-client/src/Client/Application/DTO/ShareOfCheckout/ShareOfCheckoutPaymentMethodDto.php',
@@ -504,9 +505,9 @@ class ComposerStaticInit944069ea30bf92038ac8291c8b0e568b
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInit944069ea30bf92038ac8291c8b0e568b::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInit944069ea30bf92038ac8291c8b0e568b::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInit944069ea30bf92038ac8291c8b0e568b::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit3c82990d1b9bb314b6bb6579c0be797c::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit3c82990d1b9bb314b6bb6579c0be797c::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInit3c82990d1b9bb314b6bb6579c0be797c::$classMap;
 
         }, null, ClassLoader::class);
     }
