@@ -28,14 +28,14 @@
     ),
     'guzzlehttp/guzzle' => 
     array (
-      'pretty_version' => '7.17.0',
-      'version' => '7.17.0.0',
+      'pretty_version' => '7.17.5',
+      'version' => '7.17.5.0',
       'type' => 'library',
       'install_path' => __DIR__ . '/../guzzlehttp/guzzle',
       'aliases' => 
       array (
       ),
-      'reference' => 'f61ba5ea0a55032a55ddbb72cab7d307c1043654',
+      'reference' => 'e69909f90dfeee0bd3e170057b18e0e82df030dc',
       'dev_requirement' => false,
     ),
     'guzzlehttp/promises' => 
@@ -52,14 +52,14 @@
     ),
     'guzzlehttp/psr7' => 
     array (
-      'pretty_version' => '2.13.6',
-      'version' => '2.13.6.0',
+      'pretty_version' => '2.13.7',
+      'version' => '2.13.7.0',
       'type' => 'library',
       'install_path' => __DIR__ . '/../guzzlehttp/psr7',
       'aliases' => 
       array (
       ),
-      'reference' => '2bd3dccf56e99cdacf74b1ad5e06a08a5a7739f2',
+      'reference' => 'efbd6638fa19e42cefbe89ed4f3467ed473991bb',
       'dev_requirement' => false,
     ),
     'level-2/dice' => 

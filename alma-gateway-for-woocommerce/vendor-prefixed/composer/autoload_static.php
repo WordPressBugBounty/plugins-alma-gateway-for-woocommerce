@@ -4,7 +4,7 @@
 
 namespace Alma\Vendor\Composer\Autoload;
 
-class ComposerStaticInit3c82990d1b9bb314b6bb6579c0be797c
+class ComposerStaticInit00dd0030587f5e485f1c212e60943ad6
 {
     public static $files = array (
         'e3811edf620df906119dde7e62fb7164' => __DIR__ . '/..' . '/symfony/deprecation-contracts/function.php',
@@ -505,9 +505,9 @@ class ComposerStaticInit3c82990d1b9bb314b6bb6579c0be797c
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInit3c82990d1b9bb314b6bb6579c0be797c::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInit3c82990d1b9bb314b6bb6579c0be797c::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInit3c82990d1b9bb314b6bb6579c0be797c::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit00dd0030587f5e485f1c212e60943ad6::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit00dd0030587f5e485f1c212e60943ad6::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInit00dd0030587f5e485f1c212e60943ad6::$classMap;
 
         }, null, ClassLoader::class);
     }
