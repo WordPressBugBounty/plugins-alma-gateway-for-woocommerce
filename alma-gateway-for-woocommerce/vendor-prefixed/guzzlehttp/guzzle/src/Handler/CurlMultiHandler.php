@@ -116,8 +116,8 @@ class CurlMultiHandler
     private $_mh;
 
     /**
-     * @var int Depth of nested guarded native operations (execution and
-     *          handle removal, both of which can run user callbacks). A
+     * @var int Depth of nested guarded native operations (execution, handle
+     *          removal and closing, all of which can run user callbacks). A
      *          callback can re-enter tick(), and the nested frame must not
      *          clear the outer frame's guard; deferred work stays parked
      *          until the outermost frame unwinds.
@@ -329,11 +329,16 @@ class CurlMultiHandler
     public function __destruct()
     {
         if (isset($this->_mh)) {
+            // Closing performs the final progress update of every transfer
+            // still in flight, so it is guarded like native execution.
+            ++$this->multiExecDepth;
+
             try {
                 \curl_multi_close($this->_mh);
             } catch (\Throwable $e) {
                 // Destructors must not throw.
             } finally {
+                --$this->multiExecDepth;
                 unset($this->_mh);
             }
         }
@@ -341,6 +346,7 @@ class CurlMultiHandler
         // Nothing can drive these transfers once the multi handle is gone.
         $this->handles = [];
         $this->delays = [];
+        $this->deferredCancels = [];
         $this->deferredAdds = [];
         $this->activeProxyTunnelSignatures = [];
         $this->activeProxyTunnelHandles = [];
@@ -770,6 +776,7 @@ class CurlMultiHandler
             if (isset($this->_mh)) {
                 \curl_multi_close($this->_mh);
                 unset($this->_mh);
+                $this->active = 0;
             }
             $this->proxyTunnelOwner = $signature;
 
@@ -1097,7 +1104,7 @@ class CurlMultiHandler
         while ($this->handles || !$queue->isEmpty()) {
             // If there are no transfers, then sleep for the next delay,
             // unless ready queue work could change what is pending.
-            if (!$this->active && $this->delays && $queue->isEmpty()) {
+            if ($this->hasOnlyDelayedTransfers() && $queue->isEmpty()) {
                 \usleep($this->timeToNext());
             }
             $this->tick();
@@ -1121,9 +1128,9 @@ class CurlMultiHandler
         $queue = P\Utils::queue();
 
         while ($this->hasRequest($id, $waitToken)) {
-            // If the transfer is delayed, then sleep until it is due, unless
-            // ready queue work could cancel or replace it first.
-            if (!$this->active && isset($this->delays[$id]) && $queue->isEmpty()) {
+            // If every transfer is delayed, then sleep until the next is due,
+            // unless ready queue work could cancel or replace the target first.
+            if ($this->hasOnlyDelayedTransfers() && $queue->isEmpty()) {
                 \usleep($this->timeToNext());
             }
             $this->tickFor($id, $waitToken);
@@ -1447,6 +1454,14 @@ class CurlMultiHandler
         } finally {
             --$this->messageProcessingDepth;
         }
+    }
+
+    /**
+     * The last cURL count can include pushes and miss newly attached transfers.
+     */
+    private function hasOnlyDelayedTransfers(): bool
+    {
+        return !$this->active && $this->delays !== [] && \count($this->delays) === \count($this->handles);
     }
 
     /**

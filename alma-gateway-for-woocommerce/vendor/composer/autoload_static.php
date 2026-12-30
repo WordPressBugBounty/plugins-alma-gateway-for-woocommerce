@@ -4,7 +4,7 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInit402ca86ca3a90aebb44140d67096377b
+class ComposerStaticInit07d75688253c52bdf15ecca3f0fa9a5b
 {
     public static $prefixLengthsPsr4 = array (
         'A' => 
@@ -59,6 +59,7 @@ class ComposerStaticInit402ca86ca3a90aebb44140d67096377b
         'Alma\\Gateway\\Application\\Mapper\\OrderMapper' => __DIR__ . '/../..' . '/includes/Application/Mapper/OrderMapper.php',
         'Alma\\Gateway\\Application\\Mapper\\PaymentMapper' => __DIR__ . '/../..' . '/includes/Application/Mapper/PaymentMapper.php',
         'Alma\\Gateway\\Application\\Mapper\\RefundMapper' => __DIR__ . '/../..' . '/includes/Application/Mapper/RefundMapper.php',
+        'Alma\\Gateway\\Application\\Port\\WidgetDisplaySettingsRepositoryInterface' => __DIR__ . '/../..' . '/includes/Application/Port/WidgetDisplaySettingsRepositoryInterface.php',
         'Alma\\Gateway\\Application\\Provider\\EligibilityProvider' => __DIR__ . '/../..' . '/includes/Application/Provider/EligibilityProvider.php',
         'Alma\\Gateway\\Application\\Provider\\EligibilityProviderAwareTrait' => __DIR__ . '/../..' . '/includes/Application/Provider/EligibilityProviderAwareTrait.php',
         'Alma\\Gateway\\Application\\Provider\\EligibilityProviderFactory' => __DIR__ . '/../..' . '/includes/Application/Provider/EligibilityProviderFactory.php',
@@ -83,8 +84,15 @@ class ComposerStaticInit402ca86ca3a90aebb44140d67096377b
         'Alma\\Gateway\\Application\\Service\\OrderStatusService' => __DIR__ . '/../..' . '/includes/Application/Service/OrderStatusService.php',
         'Alma\\Gateway\\Application\\Service\\PaymentService' => __DIR__ . '/../..' . '/includes/Application/Service/PaymentService.php',
         'Alma\\Gateway\\Application\\Service\\PluginService' => __DIR__ . '/../..' . '/includes/Application/Service/PluginService.php',
+        'Alma\\Gateway\\Application\\Service\\WidgetDisplaySettingsService' => __DIR__ . '/../..' . '/includes/Application/Service/WidgetDisplaySettingsService.php',
         'Alma\\Gateway\\Application\\Service\\WidgetService' => __DIR__ . '/../..' . '/includes/Application/Service/WidgetService.php',
         'Alma\\Gateway\\Domain\\Exception\\AlmaException' => __DIR__ . '/../..' . '/includes/Domain/Exception/AlmaException.php',
+        'Alma\\Gateway\\Domain\\Exception\\WidgetDisplaySettingsException' => __DIR__ . '/../..' . '/includes/Domain/Exception/WidgetDisplaySettingsException.php',
+        'Alma\\Gateway\\Domain\\Exception\\WidgetPreviewRangeException' => __DIR__ . '/../..' . '/includes/Domain/Exception/WidgetPreviewRangeException.php',
+        'Alma\\Gateway\\Domain\\Payment\\OrderCompletionDecision' => __DIR__ . '/../..' . '/includes/Domain/Payment/OrderCompletionDecision.php',
+        'Alma\\Gateway\\Domain\\Widget\\WidgetDisplayConfiguration' => __DIR__ . '/../..' . '/includes/Domain/Widget/WidgetDisplayConfiguration.php',
+        'Alma\\Gateway\\Domain\\Widget\\WidgetDisplaySettings' => __DIR__ . '/../..' . '/includes/Domain/Widget/WidgetDisplaySettings.php',
+        'Alma\\Gateway\\Domain\\Widget\\WidgetPreviewRange' => __DIR__ . '/../..' . '/includes/Domain/Widget/WidgetPreviewRange.php',
         'Alma\\Gateway\\Infrastructure\\Adapter\\BillingAddressAdapter' => __DIR__ . '/../..' . '/includes/Infrastructure/Adapter/BillingAddressAdapter.php',
         'Alma\\Gateway\\Infrastructure\\Adapter\\CartAdapter' => __DIR__ . '/../..' . '/includes/Infrastructure/Adapter/CartAdapter.php',
         'Alma\\Gateway\\Infrastructure\\Adapter\\CustomerAdapter' => __DIR__ . '/../..' . '/includes/Infrastructure/Adapter/CustomerAdapter.php',
@@ -105,6 +113,7 @@ class ComposerStaticInit402ca86ca3a90aebb44140d67096377b
         'Alma\\Gateway\\Infrastructure\\Block\\Gateway\\PnxGatewayBlock' => __DIR__ . '/../..' . '/includes/Infrastructure/Block/Gateway/PnxGatewayBlock.php',
         'Alma\\Gateway\\Infrastructure\\Block\\Widget\\WidgetBlock' => __DIR__ . '/../..' . '/includes/Infrastructure/Block/Widget/WidgetBlock.php',
         'Alma\\Gateway\\Infrastructure\\Config\\AssetsConfig' => __DIR__ . '/../..' . '/includes/Infrastructure/Config/AssetsConfig.php',
+        'Alma\\Gateway\\Infrastructure\\Config\\WidgetDisplaySettingsConfig' => __DIR__ . '/../..' . '/includes/Infrastructure/Config/WidgetDisplaySettingsConfig.php',
         'Alma\\Gateway\\Infrastructure\\Controller\\AdminController' => __DIR__ . '/../..' . '/includes/Infrastructure/Controller/AdminController.php',
         'Alma\\Gateway\\Infrastructure\\Controller\\CollectCmsDataController' => __DIR__ . '/../..' . '/includes/Infrastructure/Controller/CollectCmsDataController.php',
         'Alma\\Gateway\\Infrastructure\\Controller\\GatewayController' => __DIR__ . '/../..' . '/includes/Infrastructure/Controller/GatewayController.php',
@@ -182,6 +191,7 @@ class ComposerStaticInit402ca86ca3a90aebb44140d67096377b
         'Alma\\Gateway\\Infrastructure\\Repository\\ProductCategoryRepository' => __DIR__ . '/../..' . '/includes/Infrastructure/Repository/ProductCategoryRepository.php',
         'Alma\\Gateway\\Infrastructure\\Repository\\ProductRepository' => __DIR__ . '/../..' . '/includes/Infrastructure/Repository/ProductRepository.php',
         'Alma\\Gateway\\Infrastructure\\Repository\\UserRepository' => __DIR__ . '/../..' . '/includes/Infrastructure/Repository/UserRepository.php',
+        'Alma\\Gateway\\Infrastructure\\Repository\\WidgetDisplaySettingsRepository' => __DIR__ . '/../..' . '/includes/Infrastructure/Repository/WidgetDisplaySettingsRepository.php',
         'Alma\\Gateway\\Infrastructure\\Service\\AbstractLoggerService' => __DIR__ . '/../..' . '/includes/Infrastructure/Service/AbstractLoggerService.php',
         'Alma\\Gateway\\Infrastructure\\Service\\AssetsService' => __DIR__ . '/../..' . '/includes/Infrastructure/Service/AssetsService.php',
         'Alma\\Gateway\\Infrastructure\\Service\\CacheService' => __DIR__ . '/../..' . '/includes/Infrastructure/Service/CacheService.php',
@@ -191,6 +201,7 @@ class ComposerStaticInit402ca86ca3a90aebb44140d67096377b
         'Alma\\Gateway\\Infrastructure\\Service\\LoggerService' => __DIR__ . '/../..' . '/includes/Infrastructure/Service/LoggerService.php',
         'Alma\\Gateway\\Infrastructure\\Service\\LoggerServiceAwareTrait' => __DIR__ . '/../..' . '/includes/Infrastructure/Service/LoggerServiceAwareTrait.php',
         'Alma\\Gateway\\Infrastructure\\Service\\MigrationService' => __DIR__ . '/../..' . '/includes/Infrastructure/Service/MigrationService.php',
+        'Alma\\Gateway\\Infrastructure\\Service\\WidgetPreviewService' => __DIR__ . '/../..' . '/includes/Infrastructure/Service/WidgetPreviewService.php',
         'Alma\\Gateway\\Plugin' => __DIR__ . '/../..' . '/includes/Plugin.php',
         'Composer\\InstalledVersions' => __DIR__ . '/..' . '/composer/InstalledVersions.php',
     );
@@ -198,9 +209,9 @@ class ComposerStaticInit402ca86ca3a90aebb44140d67096377b
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInit402ca86ca3a90aebb44140d67096377b::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInit402ca86ca3a90aebb44140d67096377b::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInit402ca86ca3a90aebb44140d67096377b::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit07d75688253c52bdf15ecca3f0fa9a5b::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit07d75688253c52bdf15ecca3f0fa9a5b::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInit07d75688253c52bdf15ecca3f0fa9a5b::$classMap;
 
         }, null, ClassLoader::class);
     }

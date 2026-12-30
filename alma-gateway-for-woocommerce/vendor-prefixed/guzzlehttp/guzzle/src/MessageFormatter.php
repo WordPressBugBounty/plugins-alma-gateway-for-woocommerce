@@ -20,7 +20,7 @@ use Alma\Vendor\Psr\Http\Message\ResponseInterface;
  * - {method}:         Method of the request
  * - {uri}:            URI of the request
  * - {version}:        Protocol version
- * - {target}:         Request target of the request (path + query + fragment)
+ * - {target}:         Request target of the request (path + query)
  * - {hostname}:       Hostname of the machine that sent the request
  * - {code}:           Status code of the response (if available)
  * - {phrase}:         Reason phrase of the response  (if available)
